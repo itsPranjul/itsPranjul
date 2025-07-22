@@ -72,9 +72,6 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=itsPranjul&layout=compact&theme=vision-friendly-dark)](https://github.com/itsPranjul/github-readme-stats)
 
 ---
-### BADGES
-![GitHub last commit](https://img.shields.io/github/last-commit/itsPranjul/bodyfit)
-![GitHub code size](https://img.shields.io/github/languages/code-size/itsPranjul/bodyfit)
 
 
 ### 📫 Let's Connect :
