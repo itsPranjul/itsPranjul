@@ -1,151 +1,155 @@
-# Hey 👋 I'm Pranjul Pal
+<div align="center">
+  <img src="./assets/hero.svg" alt="Pranjul Pal - terminal intro" width="100%" />
+</div>
 
 <div align="center">
-&#x20; <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Banner" width="100%" />
+
+[![Portfolio](https://img.shields.io/badge/portfolio-visit-3ddc97?style=flat-square&labelColor=0b0f17)](https://portfolio-pranjul-dt3h.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/linkedin-connect-a78bfa?style=flat-square&labelColor=0b0f17)](https://www.linkedin.com/in/pranjul-pal-77302316b/)
+[![X](https://img.shields.io/badge/x-follow-38bdf8?style=flat-square&labelColor=0b0f17)](https://x.com/PalPranjulist)
+[![Mail](https://img.shields.io/badge/mail-say%20hi-3ddc97?style=flat-square&labelColor=0b0f17)](mailto:pranjulit4708@gmail.com)
+![Views](https://komarev.com/ghpvc/?username=itsPranjul&label=views&color=a78bfa&style=flat-square&labelColor=0b0f17)
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 </div>
 
-## 📌 About Me
+## `~/about`
 
-💻 I'm a **Full Stack Developer from India**, passionate about building scalable, user-friendly web applications and solving real-world problems through technology.
+I'm a **Full Stack Developer from India** who likes turning messy real-world workflows into clean, scalable products. By day I build a production CRM with voice (IVR), WhatsApp, RCS and lead-sync integrations. By night I'm learning how to wire LLMs, embeddings and agents into real systems.
 
-- 🚀 Currently working on frontend and backend development.
-- 🌱 Exploring system design, scalable backend architectures, and AI engineering.
-- 💡 Interested in building SaaS products and distributed systems.
-- 🧠 Continuously improving my problem-solving and development skills.
-- ⚡ In my free time, I solve DSA problems, read tech articles, and explore new technologies.
-- 🎯 Always eager to learn, collaborate, and build something impactful.
+```yaml
+name:      Pranjul Pal
+base:      Lucknow, India
+role:      Full Stack Developer (MERN + PostgreSQL)
+building:  CRM platform @ Gramik
+learning:  [system design, RAG, vector search, AI agents, MCP]
+free_time: [DSA problems, tech articles, tinkering with new tools]
+status:    open to full-time Full Stack / MERN roles
+```
 
-## 💼 What I'm Looking For
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-- Full-time opportunities as a **Full Stack Developer / MERN Stack Developer**.
-- Interested in React.js, Node.js, scalable web applications, and backend architecture.
-- Excited to work on challenging projects and innovative products.
+## `~/skills`
 
-## 🛠️ Languages & Tools
-
-### 💻 Programming Languages
-
-<p align="center">   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" /> </p>
-
-### 🎨 Frontend
-
-<p align="center">
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React.js" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="Redux" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/materialui/materialui-original.svg" alt="Material UI" width="48" height="48" />
-</p>
-
-### ⚙️ Backend
-
-<p align="center">
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/socketio/socketio-original.svg" alt="Socket.IO" width="48" height="48" />
-</p>
-
-### 🗄️ Database & Caching
-
-<p align="center">
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" alt="Prisma" width="48" height="48" />
-</p>
-
-### ☁️ Cloud, Deployment & DevOps
-
-<p align="center">
-&#x20; <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/amazonwebservices/amazonwebservices-original.svg"
-  alt="AWS"
-  width="60"
-  height="60"
-/>
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48" />
-</p>
-
-### 🔧 Tools
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original-wordmark.svg" alt="NPM" width="48" height="48" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cursor/cursor-original.svg" alt="Cursor" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/openai/412991" alt="ChatGPT" width="48" height="48" />
-  <img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" width="48" height="48" />
-</p>
-
-## 🚀 Projects & Development Interests
-
-- **Project Management Platform:** Multi-organization MERN application with role-based access control, real-time notifications, Socket.IO, BullMQ, and Redis.
-- **Social Media Application:** Full-stack application with authentication and social interactions.
-- **Blog Application:** MERN-based blogging platform.
-- **Algorithm Visualizer:** Interactive visualization of algorithms and data structures.
-- **AI Engineering:** Exploring LLMs, embeddings, vector databases, and RAG systems.
-
-## 📊 GitHub Stats & Trophies
-
-<p align="center">
-&#x20; <img src="https://streak-stats.demolab.com/?user=itsPranjul\&theme=nightowl\&hide_border=true\&cache_seconds=86400" alt="Pranjul's GitHub Streak" />
-</p>
-
-<p align="center">  <div align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=itsPranjul&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Stats"
-  />
+<div align="center">
+  <img src="./assets/skills.svg" alt="Skills by tier" width="100%" />
 </div>
 
-<p align="center">   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=itsPranjul&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top Languages"
-    height="180"
-  /> </p>
+<sub>Also in my toolbox: JavaScript, C++, Python, Java, Redux, Tailwind, Material UI, MySQL, Git, GitHub, Postman, Cursor, Claude, OpenAI.</sub>
 
-<p align="center">  <img
-    src="https://github-trophies.vercel.app/?username=itsPranjul&theme=tokyonight&no-frame=true&row=1&column=6"
-    alt="GitHub Trophies"
-  /> </p>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<p align="center">
-&#x20; <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsPranjul&theme=tokyo-night&hide_border=true&area=true"
-    alt="GitHub Activity Graph"
-    width="100%"
-  />
-</p>
+## `~/ai-lab`
 
-## 🧠 My Tech Philosophy
+I use AI in two ways: as a **coding partner** (Claude, Cursor, OpenAI) and as a **product ingredient** (retrieval, tool calling, agents). This is the pipeline I'm building and refining:
 
-- Clean, maintainable, and scalable code matters.
-- Strong fundamentals make better developers.
-- Continuous learning is essential in software engineering.
-- Technology should solve meaningful real-world problems.
-- Build, experiment, learn, and improve.
+<div align="center">
+  <img src="./assets/ai-pipeline.svg" alt="RAG pipeline" width="100%" />
+</div>
 
-## 🔗 Connect With Me
+| Experiment | What I'm testing |
+|---|---|
+| `rag/` | Chunking strategies, embeddings, top-k retrieval, answers with citations |
+| `agents/` | Tool calling, multi-step workflows, guardrails and evals |
+| `mcp/` | Letting an LLM safely talk to a CRM, calendar or database |
+| `evals/` | Measuring answer quality instead of trusting vibes |
 
-<p align="center">
-&#x20; <a href="https://www.linkedin.com/in/pranjul-pal-77302316b/" target="\_blank">
-&#x20;   <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin\&logoColor=white" alt="LinkedIn" />
-&#x20; </a>
-&#x20; <a href="https://x.com/PalPranjulist" target="\_blank">
-&#x20;   <img src="https://img.shields.io/badge/Twitter-Follow-black?style=for-the-badge\&logo=x\&logoColor=white" alt="Twitter" />
-&#x20; </a>
-&#x20; <a href="mailto\:pranjulit4708\@gmail.com">
-&#x20;   <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white" alt="Email" />
-&#x20; </a>
-&#x20; <a href="https://portfolio-pranjul-dt3h.vercel.app/" target="\_blank">
-&#x20;   <img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge\&logo=vercel\&logoColor=white" alt="Portfolio" />
-&#x20; </a>
-</p>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
----
+## `~/projects`
 
-<p align="center">   <b>💻 Turning ideas into applications, one commit at a time.</b> </p>
+<details open>
+<summary><b>Project Management Platform</b> &nbsp;<sub>MERN . Socket.IO . BullMQ . Redis</sub></summary>
+<br/>
 
-<p align="center">   ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me. </p>
+Multi-organization app with role-based access control, real-time notifications and background job queues.
+
+</details>
+
+<details>
+<summary><b>Chatify</b> &nbsp;<sub>React . Node . Socket.IO</sub></summary>
+<br/>
+
+Real-time chat application with live messaging.
+
+</details>
+
+<details>
+<summary><b>Social Media App</b> &nbsp;<sub>MERN</sub></summary>
+<br/>
+
+Full-stack app with authentication and social interactions.
+
+</details>
+
+<details>
+<summary><b>Blog Platform</b> &nbsp;<sub>MERN</sub></summary>
+<br/>
+
+Full-featured blogging application.
+
+</details>
+
+<details>
+<summary><b>Algorithm Visualizer</b> &nbsp;<sub>JavaScript . React</sub></summary>
+<br/>
+
+Interactive visualizations of algorithms and data structures.
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `~/git log --oneline`
+
+```text
+a7f3c21 feat: ship CRM integrations - Exotel IVR, WhatsApp, RCS, Facebook leads, Interkart
+5be90d4 feat: build real-time, multi-org project management platform
+2c41e8a feat: add chat, social and blog apps to the portfolio
+9d0b6f7 wip:  learning RAG, agents and MCP
+HEAD -> main  next: ship an AI app with citations
+```
+
+## `~/quest-log`
+
+- [x] Ship production integrations on a live CRM
+- [x] Build a real-time app with queues and role-based access
+- [ ] Ship a RAG app with citations and evals
+- [ ] Go deep on system design and distributed systems
+- [ ] Contribute to an open-source project
+- [ ] Launch my own SaaS
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `~/stats`
+
+<div align="center">
+
+<img height="170" src="https://streak-stats.demolab.com/?user=itsPranjul&background=0B0F17&ring=A78BFA&fire=3DDC97&currStreakLabel=3DDC97&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA4B2&stroke=1F2937&border=1F2937" alt="Streak" />
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=itsPranjul&show_icons=true&hide_border=true&bg_color=0b0f17&title_color=3ddc97&text_color=c9d1d9&icon_color=a78bfa" alt="Stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=itsPranjul&layout=compact&hide_border=true&bg_color=0b0f17&title_color=3ddc97&text_color=c9d1d9" alt="Top languages" />
+
+</div>
+
+## `~/principles`
+
+```text
+1. Clean, maintainable code beats clever code.
+2. Strong fundamentals outlast every framework.
+3. Use AI to move faster, but understand every line that ships.
+4. Build, measure, learn, repeat.
+```
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+**Have a product, a problem or a role in mind? Let's talk.**
+
+`pranjulit4708@gmail.com`
+
+<sub>Turning ideas into applications, one commit at a time.</sub>
+
+</div>
