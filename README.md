@@ -59,7 +59,12 @@
 ### ☁️ Cloud, Deployment & DevOps
 
 <p align="center">
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="48" height="48" />
+&#x20; <img
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+  alt="AWS"
+  width="60"
+  height="60"
+/>
 &#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" />
 &#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" />
 &#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48" />
@@ -87,7 +92,9 @@
 &#x20; <img src="https://streak-stats.demolab.com/?user=itsPranjul\&theme=nightowl\&hide_border=true\&cache_seconds=86400" alt="Pranjul's GitHub Streak" />
 </p>
 
-<p align="center">   ![GitHub Stats](./profile/stats.svg)</p>
+<p align="center">  <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=itsPranjul&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</div>
 
 <p align="center">   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsPranjul\&layout=compact\&theme=tokyonight\&hide_border=true" alt="Top Languages" /> </p>
 
