@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Pranjul Pal - terminal intro" width="100%" />
+  <img src="./hero.svg" alt="Pranjul Pal - terminal intro" width="100%" />
 </div>
 
 <div align="center">
@@ -10,7 +10,7 @@
 [![Mail](https://img.shields.io/badge/mail-say%20hi-3ddc97?style=flat-square&labelColor=0b0f17)](mailto:pranjulit4708@gmail.com)
 ![Views](https://komarev.com/ghpvc/?username=itsPranjul&label=views&color=a78bfa&style=flat-square&labelColor=0b0f17)
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 </div>
 
@@ -28,24 +28,24 @@ free_time: [DSA problems, tech articles, tinkering with new tools]
 status:    open to full-time Full Stack / MERN roles
 ```
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## `~/skills`
 
 <div align="center">
-  <img src="./assets/skills.svg" alt="Skills by tier" width="100%" />
+  <img src="./skills.svg" alt="Skills by tier" width="100%" />
 </div>
 
 <sub>Also in my toolbox: JavaScript, C++, Python, Java, Redux, Tailwind, Material UI, MySQL, Git, GitHub, Postman, Cursor, Claude, OpenAI.</sub>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## `~/ai-lab`
 
 I use AI in two ways: as a **coding partner** (Claude, Cursor, OpenAI) and as a **product ingredient** (retrieval, tool calling, agents). This is the pipeline I'm building and refining:
 
 <div align="center">
-  <img src="./assets/ai-pipeline.svg" alt="RAG pipeline" width="100%" />
+  <img src="./ai-pipeline.svg" alt="RAG pipeline" width="100%" />
 </div>
 
 | Experiment | What I'm testing |
@@ -55,7 +55,7 @@ I use AI in two ways: as a **coding partner** (Claude, Cursor, OpenAI) and as a 
 | `mcp/` | Letting an LLM safely talk to a CRM, calendar or database |
 | `evals/` | Measuring answer quality instead of trusting vibes |
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## `~/projects`
 
@@ -99,7 +99,7 @@ Interactive visualizations of algorithms and data structures.
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## `~/git log --oneline`
 
@@ -120,7 +120,7 @@ HEAD -> main  next: ship an AI app with citations
 - [ ] Contribute to an open-source project
 - [ ] Launch my own SaaS
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 ## `~/stats`
 
@@ -144,7 +144,7 @@ HEAD -> main  next: ship an AI app with citations
 
 <div align="center">
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 **Have a product, a problem or a role in mind? Let's talk.**
 
