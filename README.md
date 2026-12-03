@@ -92,15 +92,29 @@
 </p>
 
 <p align="center">  <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=itsPranjul&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=itsPranjul&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Stats"
+  />
 </div>
 
-<p align="center">   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsPranjul\&layout=compact\&theme=tokyonight\&hide_border=true" alt="Top Languages" /> </p>
+<p align="center">   <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=itsPranjul&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  /> </p>
 
-<p align="center">   <img src="https://github-profile-trophy.vercel.app/?username=itsPranjul\&theme=tokyonight\&no-frame=true\&row=1\&column=6" alt="GitHub Trophies" /> </p>
+<p align="center">  <img
+    src="https://github-trophies.vercel.app/?username=itsPranjul&theme=tokyonight&no-frame=true&row=1&column=6"
+    alt="GitHub Trophies"
+  /> </p>
 
 <p align="center">
-&#x20; <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsPranjul\&theme=tokyo-night\&hide_border=true" alt="GitHub Activity Graph" />
+&#x20; <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=itsPranjul&theme=tokyo-night&hide_border=true&area=true"
+    alt="GitHub Activity Graph"
+    width="100%"
+  />
 </p>
 
 ## 🧠 My Tech Philosophy
