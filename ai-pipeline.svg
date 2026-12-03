@@ -1,4 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+
+  <!--
+    Designed and created by Pranjul Pal.
+    Copyright © 2026 Pranjul Pal.
+    Reuse or redistribution requires permission.
+  -->
+
+  <!-- Your existing SVG elements go here -->
+
+</svg><svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" xmlns:c2pa="http://c2pa.org/manifest">
 <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#334155"/></marker></defs>
 <rect x="10" y="10" width="880" height="280" rx="14" fill="#0b0f17" stroke="#1f2937"/>
 <text x="50" y="52" font-size="16" fill="#a78bfa">&#10095; <tspan fill="#3ddc97">cat rag-pipeline.flow</tspan></text>
