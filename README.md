@@ -87,7 +87,7 @@
 &#x20; <img src="https://streak-stats.demolab.com/?user=itsPranjul\&theme=nightowl\&hide_border=true\&cache_seconds=86400" alt="Pranjul's GitHub Streak" />
 </p>
 
-<p align="center">   <img src="https://github-readme-stats.vercel.app/api?username=itsPranjul\&show_icons=true\&theme=tokyonight\&hide_border=true" alt="Pranjul's GitHub Stats" /> </p>
+<p align="center">   ![GitHub Stats](./profile/stats.svg)</p>
 
 <p align="center">   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsPranjul\&layout=compact\&theme=tokyonight\&hide_border=true" alt="Top Languages" /> </p>
 
