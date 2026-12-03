@@ -22,7 +22,7 @@ I'm a **Full Stack Developer from India** who likes turning messy real-world wor
 name:      Pranjul Pal
 base:      Lucknow, India
 role:      Full Stack Developer (MERN + PostgreSQL)
-building:  CRM platform @ Gramik
+building:  Gramik
 learning:  [system design, RAG, vector search, AI agents, MCP]
 free_time: [DSA problems, tech articles, tinkering with new tools]
 status:    open to full-time Full Stack / MERN roles
@@ -33,7 +33,7 @@ status:    open to full-time Full Stack / MERN roles
 ## `~/skills`
 
 <div align="center">
-  <img src="./skills.svg" alt="Skills by tier" width="100%" />
+  <img src="./skills (1).svg" alt="Skills by tier" width="100%" />
 </div>
 
 <sub>Also in my toolbox: JavaScript, C++, Python, Java, Redux, Tailwind, Material UI, MySQL, Git, GitHub, Postman, Cursor, Claude, OpenAI.</sub>
