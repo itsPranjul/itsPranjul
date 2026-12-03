@@ -1,48 +1,66 @@
 <div align="center">
-  <img src="./hero.svg" alt="Pranjul Pal - terminal intro" width="100%" />
+  <img src="./hero.svg" alt="itsPranjul - terminal intro" width="100%" />
 </div>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/portfolio-visit-3ddc97?style=flat-square&labelColor=0b0f17)](https://portfolio-pranjul-dt3h.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/linkedin-connect-a78bfa?style=flat-square&labelColor=0b0f17)](https://www.linkedin.com/in/pranjul-pal-77302316b/)
-[![X](https://img.shields.io/badge/x-follow-38bdf8?style=flat-square&labelColor=0b0f17)](https://x.com/PalPranjulist)
-[![Mail](https://img.shields.io/badge/mail-say%20hi-3ddc97?style=flat-square&labelColor=0b0f17)](mailto:pranjulit4708@gmail.com)
-![Views](https://komarev.com/ghpvc/?username=itsPranjul&label=views&color=a78bfa&style=flat-square&labelColor=0b0f17)
-
-<img src="./divider.svg" width="100%" alt="" />
+[![Portfolio](https://img.shields.io/badge/Portfolio-3ddc97?style=for-the-badge&logo=vercel&logoColor=0b0f17)](https://portfolio-pranjul-dt3h.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjul-pal-77302316b/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/PalPranjulist)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranjulit4708@gmail.com)
+![Views](https://komarev.com/ghpvc/?username=itsPranjul&label=Profile%20views&color=a78bfa&style=for-the-badge&labelColor=0b0f17)
 
 </div>
 
-## `~/about`
+---
 
-I'm a **Full Stack Developer from India** who likes turning messy real-world workflows into clean, scalable products. By day I build a production CRM with voice (IVR), WhatsApp, RCS and lead-sync integrations. By night I'm learning how to wire LLMs, embeddings and agents into real systems.
+## 👨‍💻 About
 
-```yaml
-name:      Pranjul Pal
-base:      Lucknow, India
-role:      Full Stack Developer (MERN + PostgreSQL)
-building:  Gramik
-learning:  [system design, RAG, vector search, AI agents, MCP]
-free_time: [DSA problems, tech articles, tinkering with new tools]
-status:    open to full-time Full Stack / MERN roles
-```
+I'm a **Full Stack & Mobile Developer from India** who turns messy real-world workflows into clean, scalable products. By day I'm building **Gramik**, working across web and mobile with React, React Native and Flutter. By night I'm learning to wire LLMs, embeddings and agents into real systems.
 
-<img src="./divider.svg" width="100%" alt="" />
+| | |
+|---|---|
+| 📍 **Base** | Lucknow, India |
+| 💼 **Role** | Full Stack & Mobile Developer (MERN + PostgreSQL, React Native, Flutter) |
+| 🚀 **Building** | Gramik |
+| 🌱 **Learning** | System design · RAG · Vector search · AI agents · MCP |
+| 🎯 **Free time** | DSA problems · tech articles · tinkering with new tools |
+| 📬 **Status** | Open to full-time Full Stack / MERN roles |
 
-## `~/skills`
+---
+
+## 🧰 Tech Stack
 
 <div align="center">
-  <img src="./skills (1).svg" alt="Skills by tier" width="100%" />
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,cpp,py,java&theme=dark" alt="Languages" />
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind,mui,html,css&theme=dark" alt="Frontend" />
+
+**Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" alt="Mobile" />
+<img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" height="48" />
+
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,redis&theme=dark" alt="Backend" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode&theme=dark" alt="Tools" />
+
+**AI**<br/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
+
 </div>
 
-<sub>Also in my toolbox: JavaScript, C++, Python, Java, Redux, Tailwind, Material UI, MySQL, Git, GitHub, Postman, Cursor, Claude, OpenAI.</sub>
+---
 
-<img src="./divider.svg" width="100%" alt="" />
+## 🤖 AI Lab
 
-## `~/ai-lab`
-
-I use AI in two ways: as a **coding partner** (Claude, Cursor, OpenAI) and as a **product ingredient** (retrieval, tool calling, agents). This is the pipeline I'm building and refining:
+I use AI two ways: as a **coding partner** (Claude, Cursor, OpenAI) and as a **product ingredient** (retrieval, tool calling, agents).
 
 <div align="center">
   <img src="./ai-pipeline.svg" alt="RAG pipeline" width="100%" />
@@ -50,79 +68,87 @@ I use AI in two ways: as a **coding partner** (Claude, Cursor, OpenAI) and as a 
 
 | Experiment | What I'm testing |
 |---|---|
-| `rag/` | Chunking strategies, embeddings, top-k retrieval, answers with citations |
-| `agents/` | Tool calling, multi-step workflows, guardrails and evals |
-| `mcp/` | Letting an LLM safely talk to a CRM, calendar or database |
-| `evals/` | Measuring answer quality instead of trusting vibes |
+| 🔎 `rag/` | Chunking strategies, embeddings, top-k retrieval, answers with citations |
+| 🧠 `agents/` | Tool calling, multi-step workflows, guardrails and evals |
+| 🔌 `mcp/` | Letting an LLM safely talk to a calendar, database or business app |
+| 📏 `evals/` | Measuring answer quality instead of trusting vibes |
 
-<img src="./divider.svg" width="100%" alt="" />
+---
 
-## `~/projects`
+## 🚀 Projects
 
 <details open>
-<summary><b>Project Management Platform</b> &nbsp;<sub>MERN . Socket.IO . BullMQ . Redis</sub></summary>
+<summary><b>Project Management Platform</b></summary>
 <br/>
 
-Multi-organization app with role-based access control, real-time notifications and background job queues.
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+Multi-organization app with role-based access control, real-time notifications and BullMQ background job queues.
 
 </details>
 
 <details>
-<summary><b>Chatify</b> &nbsp;<sub>React . Node . Socket.IO</sub></summary>
+<summary><b>Chatify</b></summary>
 <br/>
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
 
 Real-time chat application with live messaging.
 
 </details>
 
 <details>
-<summary><b>Social Media App</b> &nbsp;<sub>MERN</sub></summary>
+<summary><b>Social Media App</b></summary>
 <br/>
+
+![MERN](https://img.shields.io/badge/MERN-Stack-3ddc97?style=flat-square&logo=mongodb&logoColor=white)
 
 Full-stack app with authentication and social interactions.
 
 </details>
 
 <details>
-<summary><b>Blog Platform</b> &nbsp;<sub>MERN</sub></summary>
+<summary><b>Blog Platform</b></summary>
 <br/>
+
+![MERN](https://img.shields.io/badge/MERN-Stack-3ddc97?style=flat-square&logo=mongodb&logoColor=white)
 
 Full-featured blogging application.
 
 </details>
 
 <details>
-<summary><b>Algorithm Visualizer</b> &nbsp;<sub>JavaScript . React</sub></summary>
+<summary><b>Algorithm Visualizer</b></summary>
 <br/>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
 Interactive visualizations of algorithms and data structures.
 
 </details>
 
-<img src="./divider.svg" width="100%" alt="" />
+---
 
-## `~/git log --oneline`
+## 🗺️ Quest Log
 
-```text
-a7f3c21 feat: ship CRM integrations - Exotel IVR, WhatsApp, RCS, Facebook leads, Interkart
-5be90d4 feat: build real-time, multi-org project management platform
-2c41e8a feat: add chat, social and blog apps to the portfolio
-9d0b6f7 wip:  learning RAG, agents and MCP
-HEAD -> main  next: ship an AI app with citations
-```
-
-## `~/quest-log`
-
-- [x] Ship production integrations on a live CRM
+- [x] Build and ship Gramik
 - [x] Build a real-time app with queues and role-based access
 - [ ] Ship a RAG app with citations and evals
 - [ ] Go deep on system design and distributed systems
 - [ ] Contribute to an open-source project
 - [ ] Launch my own SaaS
 
-<img src="./divider.svg" width="100%" alt="" />
+---
 
-## `~/stats`
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -133,22 +159,22 @@ HEAD -> main  next: ship an AI app with citations
 
 </div>
 
-## `~/principles`
+---
 
-```text
-1. Clean, maintainable code beats clever code.
-2. Strong fundamentals outlast every framework.
-3. Use AI to move faster, but understand every line that ships.
-4. Build, measure, learn, repeat.
-```
+## 🧭 Principles
+
+> 1. Clean, maintainable code beats clever code.
+> 2. Strong fundamentals outlast every framework.
+> 3. Use AI to move faster, but understand every line that ships.
+> 4. Build, measure, learn, repeat.
+
+---
 
 <div align="center">
 
-<img src="./divider.svg" width="100%" alt="" />
-
 **Have a product, a problem or a role in mind? Let's talk.**
 
-`pranjulit4708@gmail.com`
+[![Email](https://img.shields.io/badge/pranjulit4708@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranjulit4708@gmail.com)
 
 <sub>Turning ideas into applications, one commit at a time.</sub>
 
