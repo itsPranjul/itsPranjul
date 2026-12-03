@@ -70,11 +70,13 @@
 </p>
 
 ### 🔧 Tools
-
 <p align="center">
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="48" height="48" />
-&#x20; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original-wordmark.svg" alt="NPM" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original-wordmark.svg" alt="NPM" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cursor/cursor-original.svg" alt="Cursor" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/openai/412991" alt="ChatGPT" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" width="48" height="48" />
 </p>
 
 ## 🚀 Projects & Development Interests
