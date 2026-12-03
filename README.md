@@ -59,7 +59,7 @@
 ### ☁️ Cloud, Deployment & DevOps
 
 <p align="center">
-&#x20; <img src="[https://github.com/devicons/devicon/tree/v2.18.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg](https://github.com/devicons/devicon/blob/v2.18.0/icons/amazonwebservices/amazonwebservices-original.svg)"
+&#x20; <img src="https://github.com/devicons/devicon/blob/v2.18.0/icons/amazonwebservices/amazonwebservices-original.svg"
   alt="AWS"
   width="60"
   height="60"
